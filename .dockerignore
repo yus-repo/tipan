@@ -1,0 +1,10 @@
+.git
+.gitignore
+.DS_Store
+Thumbs.db
+README.md
+KATALOG_ASET.md
+google-apps-script.gs
+Dockerfile
+docker-compose.yml
+.dockerignore
